@@ -289,8 +289,6 @@ See [QUESTIONS_AND_ASSUMPTIONS.md](QUESTIONS_AND_ASSUMPTIONS.md) for the complet
 
 - **Google Gemini API (`google-genai`)** — Optional external structured JSON extraction mode (disabled by default in favor of Local mode unless enabled and configured with `GEMINI_API_KEY`).
 - **RapidOCR / Tesseract OCR** — Local optical character recognition for scanned PDFs and image invoices.
-- **AI Coding Assistant (Antigravity)** — Assisted with architecture, modular implementation, test authoring, and verification.
-
 ---
 
 # 25. Future Enhancements

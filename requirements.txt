@@ -1,0 +1,26 @@
+# Core UI & Visualization
+streamlit>=1.42.0
+plotly>=5.24.0
+pandas>=2.2.3,<3.0.0
+
+# Document Processing & OCR
+pymupdf>=1.24.0
+pillow>=10.4.0
+pytesseract>=0.3.13
+pdf2image>=1.17.0
+pypdfium2>=4.30.0
+opencv-python-headless>=4.10.0
+rapidocr-onnxruntime>=1.4.0
+
+# AI & Schema Validation
+google-genai>=1.0.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+
+# Database & Utilities
+sqlalchemy>=2.0.35,<2.1.0
+rapidfuzz>=3.9.0
+
+# Synthetic Test Invoice Generation & Testing
+reportlab>=4.2.0
+pytest>=8.3.0

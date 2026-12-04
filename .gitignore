@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Runtime Data & Customer Documents (NEVER commit invoices or DBs)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Test / Build Artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

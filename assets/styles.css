@@ -1,0 +1,80 @@
+/* InvoiceGuard AI - Subtle Financial-Tech Styling */
+
+.ig-header-banner {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #1D4ED8;
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.ig-header-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.ig-header-subtitle {
+    font-size: 0.88rem;
+    color: #475569;
+    margin: 0.2rem 0 0 0;
+}
+
+.ig-disclaimer-box {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    border-left: 4px solid #1D4ED8;
+    border-radius: 6px;
+    padding: 0.65rem 0.9rem;
+    color: #1E3A8A;
+    font-size: 0.86rem;
+    font-weight: 500;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.ig-badge {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.ig-badge-verified {
+    background: #DCFCE7;
+    color: #166534;
+    border: 1px solid #86EFAC;
+}
+
+.ig-badge-review {
+    background: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+}
+
+.ig-badge-flagged {
+    background: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+.ig-badge-neutral {
+    background: #F1F5F9;
+    color: #334155;
+    border: 1px solid #CBD5E1;
+}
+
+.ig-evidence-snippet {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 0.45rem 0.7rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    color: #1E293B;
+    word-break: break-word;
+}
